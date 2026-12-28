@@ -1,0 +1,20 @@
+@font-face{font-family:Newsreader;src:url('./newsreader.ttf') format('truetype');font-weight:400;font-style:normal;font-display:swap}
+.opening.traders-opening,.opening.sketch-opening{min-height:740px}.corner{position:absolute;inset:0 0 auto;min-height:78px;display:flex;align-items:center;padding:20px 6%;background:white;z-index:4;border-bottom:1px solid #e5e9ed}.with-photo .corner a,.with-photo .corner a:hover{color:#17334f}.corner .wordmark{font-family:Newsreader,Georgia,serif;font-size:23px;font-weight:400}.corner nav{align-items:center;gap:30px;font-size:13px}.corner nav a:last-child{background:#17334f;color:white;border-radius:6px;padding:8px 18px}.traders-opening .hero-photo{top:78px}.traders-opening .intro{left:50%;top:calc(50% + 35px);bottom:auto;transform:translate(-50%,-50%);text-align:center;max-width:90%;width:max-content}.traders-opening .intro h1,.traders-opening .intro h1 span:last-child{font-family:Newsreader,Georgia,serif;font-style:normal;font-weight:400;font-size:clamp(43px,5.1vw,74px);letter-spacing:-.02em;line-height:1.1}.traders-opening .intro h1 span{margin:auto!important}.hero-actions{display:flex;gap:14px;justify-content:center;margin-top:40px;pointer-events:auto}.hero-actions a{display:inline-block;border:1px solid rgba(255,255,255,.7);color:#fff;font:13px Figtree,Arial,sans-serif;padding:13px 25px;border-radius:6px}.hero-actions a:first-child{color:#17334f;background:#fff;border-color:#fff}.hero-actions a:hover{text-decoration:none;outline:1px solid #fff;outline-offset:3px}
+@media(max-width:600px){.opening.traders-opening,.opening.sketch-opening{min-height:650px}.corner{padding:21px 7%;min-height:114px;display:block}.corner .wordmark{font-size:21px}.corner nav{margin-top:15px;flex-direction:row;gap:18px;font-size:11px}.corner nav a:last-child{padding:6px 11px}.traders-opening .hero-photo{top:114px}.traders-opening .intro{top:calc(50% + 40px);left:50%;bottom:auto;transform:translate(-50%,-50%);text-align:center}.traders-opening .intro h1,.traders-opening .intro h1 span:last-child{font-size:clamp(32px,8.8vw,43px)}.hero-actions{margin-top:28px;gap:12px}.hero-actions a{padding:11px 18px;font-size:12px}}
+
+/* Photo navigation floats directly over the campus image. */
+.traders-opening .corner{background:transparent;border:0;min-height:108px;padding:29px 6%;align-items:center}
+.traders-opening.with-photo .corner a,.traders-opening.with-photo .corner a:hover{color:#fff}
+.traders-opening .corner .wordmark{font-size:31px}
+.traders-opening .corner nav{font-size:15px;gap:35px}
+.traders-opening .corner nav a:last-child{background:transparent;border:1px solid rgba(255,255,255,.8);padding:10px 22px}
+.traders-opening .hero-photo{top:0}
+.traders-opening .intro{top:52%}
+@media(max-width:600px){.traders-opening .corner{min-height:120px;padding:25px 7%;display:block}.traders-opening .corner .wordmark{font-size:27px}.traders-opening .corner nav{font-size:12px;gap:20px;margin-top:17px}.traders-opening .corner nav a:last-child{padding:7px 12px}.traders-opening .hero-photo{top:0}.traders-opening .intro{top:53%}}
+
+/* Compact transparent navigation. */
+.traders-opening .corner{min-height:72px;padding:17px 5%;}
+.traders-opening .corner .wordmark{font-size:24px}
+.traders-opening .corner nav{font-size:13px;gap:27px}
+.traders-opening .corner nav a:last-child{padding:7px 16px}
+@media(max-width:600px){.traders-opening .corner{min-height:96px;padding:19px 7%}.traders-opening .corner .wordmark{font-size:23px}.traders-opening .corner nav{font-size:11px;gap:18px;margin-top:11px}.traders-opening .corner nav a:last-child{padding:6px 10px}}
