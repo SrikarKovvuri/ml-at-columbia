@@ -16,13 +16,14 @@ function renderWork(project){
  const card=document.createElement('article');card.className='current-work-card';
  const kind=document.createElement('p');kind.className='project-kind';
  kind.textContent=project.n==='FireGuard'?'Published in Energies':project.org==='Internal research'?'Independent research':project.org==='Internal'?'Student-led project':project.org==='Four hospital collaborators'?'Clinical collaboration':'Industry project';
- const title=document.createElement('h4');title.textContent=decode(project.n);
+ const title=document.createElement('h3');title.textContent=decode(project.n);
  const description=document.createElement('p');description.className='project-description';description.textContent=project.t;
  card.append(kind,title,description);return card;
 }
 const projects=document.querySelector('#current-projects'),research=document.querySelector('#current-research');
-if(projects&&research)data.forEach(project=>{
- const destination=researchNames.has(decode(project.n))?research:projects;
- destination.append(renderWork(project));
-});
+if(projects&&research){
+ ['Online Reindexing for OpenSearch','Autoresearch Agent'].forEach(name=>{const project=data.find(p=>decode(p.n)===name);if(project)projects.append(renderWork(project))});
+ const project=data.find(p=>p.n==='Behavioral Sentinels');
+ if(project){const card=renderWork({...project,t:'When do long-running AI agents begin to fail, and can we detect it before they do? We study failure prediction and recovery across 8,894 LLM trajectories and 22 monitoring designs.'});research.append(card)}
+}
 })();
