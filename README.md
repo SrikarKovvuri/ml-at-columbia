@@ -10,3 +10,7 @@ Static website deployed through Vercel. No build step.
 - `images/companies/`: member destination logos.
 
 Run locally: `python3 -m http.server 8765`. Vercel uses `vercel.json` for clean URLs.
+
+## Page-view analytics
+
+Home, Projects, and Research load Vercel Web Analytics once per page using Vercel’s HTML integration. In the Vercel project, open Analytics and enable Web Analytics, then deploy this change. View visitors and page views in that Analytics tab. The analytics endpoint is supplied by Vercel and is not available on the local Python preview server. Existing historical traffic is not backfilled.
