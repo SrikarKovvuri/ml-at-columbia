@@ -76,3 +76,5 @@
 .site-footer nav{display:grid;grid-template-columns:repeat(2,max-content);gap:8px 30px;font:15px/1.6 Figtree,Arial}
 .footer-contact{display:flex;flex-direction:column;align-items:flex-start;gap:8px;font:15px/1.6 Figtree,Arial}.footer-contact span{font-size:13px}.site-footer a{color:inherit}
 @media(max-width:700px){.site-footer{grid-template-columns:1fr 1fr;gap:28px 20px}.footer-contact{grid-column:1/-1}.footer-identity{font-size:25px}.site-footer nav{gap:8px 18px}}
+
+.site-footer .footer-identity{display:block;width:170px;line-height:0}.site-footer .footer-identity img{display:block;width:100%;height:auto}@media(max-width:700px){.site-footer .footer-identity{width:145px}}

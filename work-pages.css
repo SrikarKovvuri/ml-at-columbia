@@ -12,3 +12,5 @@ body[data-work-page="projects"] .index-entry h2{font-size:29px;margin-top:12px;m
 body[data-work-page="projects"] .work-description{font-size:16px;line-height:1.7}
 .project-topics{font:13px/1.6 Figtree,Arial;margin:0;padding-top:20px;border-top:1px solid #dbe2e8;margin-top:auto}
 @media(max-width:700px){body[data-work-page="projects"] #work-index{grid-template-columns:1fr;gap:20px}body[data-work-page="projects"] .index-entry{padding:25px}body[data-work-page="projects"] .index-entry h2{font-size:26px}}
+
+.site-footer .footer-identity{display:block;width:170px;line-height:0}.site-footer .footer-identity img{display:block;width:100%;height:auto}@media(max-width:700px){.site-footer .footer-identity{width:145px}}
