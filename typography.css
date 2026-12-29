@@ -1,0 +1,10 @@
+/* Shared type and text colors across the site. Hero lettering and brand artwork retain their approved styling. */
+@font-face{font-family:Figtree;src:url('/figtree-medium.ttf') format('truetype');font-weight:500 600;font-style:normal;font-display:swap}
+:root{--text-ink:#17334f;--body-font:Figtree,Arial,sans-serif;--heading-font:Newsreader,Georgia,serif}
+body{font-family:var(--body-font);color:var(--text-ink)}
+main>section:not(.opening),body[data-work-page] main,.site-footer{color:var(--text-ink)}
+.about-title,.section-heading h2,.work-heading h2,#join>h2,.work-pathway h3,#join .join-option h3,.club-values h3,body[data-work-page] h1,body[data-work-page] .index-entry h2{font-family:var(--heading-font)!important;font-weight:400;color:var(--text-ink)}
+.about-text p,.club-values details p,.current-work-copy,.work-pathway p,.placements-section .destinations-copy,#join .join-option p,.index-entry .work-description,.index-entry .work-type,.project-topics,.footer-contact{font-family:var(--body-font);color:var(--text-ink)!important}
+.placements-section .destinations-copy{font-size:21px;line-height:1.65}
+.site-footer a,.pathway-link,.page-header nav a{color:var(--text-ink)}
+@media(max-width:600px){.placements-section .destinations-copy{font-size:19px}}
