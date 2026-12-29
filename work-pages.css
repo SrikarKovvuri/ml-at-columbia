@@ -14,3 +14,5 @@ body[data-work-page="projects"] .work-description{font-size:16px;line-height:1.7
 @media(max-width:700px){body[data-work-page="projects"] #work-index{grid-template-columns:1fr;gap:20px}body[data-work-page="projects"] .index-entry{padding:25px}body[data-work-page="projects"] .index-entry h2{font-size:26px}}
 
 .site-footer .footer-identity{display:block;width:170px;line-height:0}.site-footer .footer-identity img{display:block;width:100%;height:auto}@media(max-width:700px){.site-footer .footer-identity{width:145px}}
+
+.site-footer nav{display:flex;flex-direction:row;flex-wrap:wrap;align-items:center;gap:12px 24px}@media(max-width:700px){.site-footer nav{grid-column:1/-1;gap:12px 22px}}
