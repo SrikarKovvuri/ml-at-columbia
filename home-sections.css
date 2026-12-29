@@ -95,3 +95,6 @@
 .site-footer .footer-identity{margin:0 auto}.site-footer nav{justify-content:center;gap:12px 24px}.site-footer .footer-contact{align-items:center;text-align:center;gap:6px}
 
 .club-slide.portrait-slide{flex-basis:clamp(150px,18.67vw,275.56px)}.club-slide.portrait-slide img{aspect-ratio:2/3}@media(max-width:600px){.club-slide.portrait-slide{flex-basis:34.67vw}}
+
+@media(max-width:600px){.traders-opening .corner nav a{white-space:nowrap;min-height:36px;display:inline-flex;align-items:center}.traders-opening .corner nav a:last-child{min-height:36px}}
+@media(max-width:380px){.traders-opening .corner{min-height:145px}.traders-opening .corner nav{display:grid;grid-template-columns:repeat(3,max-content);justify-content:start;gap:0 20px;line-height:1.3}.traders-opening .corner nav a{font-size:12px;line-height:1.3}.traders-opening .corner nav a:last-child{height:32px;min-height:32px}}
