@@ -86,3 +86,5 @@
 #join .join-option .join-link{margin-top:auto;font:15px/1.5 Figtree,Arial;padding:11px 16px;border-radius:8px}
 #join .join-option .cohort-status{font-size:15px;margin-top:auto;margin-bottom:0}
 @media(max-width:600px){#join .join-options{grid-template-columns:1fr;gap:35px}#join>h2{font-size:35px}#join .join-option h3{font-size:28px}#join .join-option p{font-size:16px}}
+
+.company-logos .openai-lockup{gap:8px}.company-logos .openai-lockup img.openai-symbol{width:38px;height:38px;flex:0 0 38px}.company-logos .openai-lockup img.openai-wordmark{width:110px;height:auto;max-height:38px;flex:0 0 110px}
