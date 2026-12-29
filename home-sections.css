@@ -58,3 +58,5 @@
 .work-page-links a{display:flex;align-items:center;justify-content:space-between;gap:25px;border-top:1px solid #bbcbd8;border-bottom:1px solid #bbcbd8;padding:24px 0;font:400 32px/1.2 Newsreader,Georgia;color:#17334f}
 .work-page-links a:hover{text-decoration:none;color:#326ca0}.work-page-links a span:last-child{font:24px Figtree,Arial}
 @media(max-width:600px){.work-page-links{grid-template-columns:1fr;gap:0}.work-page-links a{font-size:29px;padding:22px 0}.work-page-links a+a{border-top:0}}
+
+.work-section .work-heading{margin-bottom:20px}.current-work-copy{font:17px/1.7 Figtree,Arial;color:#17334f;margin:0 0 26px;max-width:850px}@media(max-width:600px){.current-work-copy{font-size:16px}}
