@@ -93,3 +93,5 @@
 
 .site-footer{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:24px}
 .site-footer .footer-identity{margin:0 auto}.site-footer nav{justify-content:center;gap:12px 24px}.site-footer .footer-contact{align-items:center;text-align:center;gap:6px}
+
+.club-slide.portrait-slide{flex-basis:clamp(150px,18.67vw,275.56px)}.club-slide.portrait-slide img{aspect-ratio:2/3}@media(max-width:600px){.club-slide.portrait-slide{flex-basis:34.67vw}}
