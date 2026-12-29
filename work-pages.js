@@ -7,6 +7,6 @@ const index=document.querySelector('#work-index');
  const article=document.createElement('article');article.className='index-entry';
  const heading=document.createElement('div');const title=document.createElement('h2');title.textContent=decode(project.n);
  const type=document.createElement('p');type.className='work-type';type.textContent=project.n==='FireGuard'?'Published in Energies':isResearch?'Independent research':project.org==='Internal'?'Student-led project':project.org==='Four hospital collaborators'?'Clinical collaboration':'Industry project';
- heading.append(type,title);const description=document.createElement('p');description.className='work-description';description.textContent=project.t;article.append(heading,description);index.append(article);
+ heading.append(type,title);const description=document.createElement('p');description.className='work-description';description.textContent=project.t;article.append(heading,description);if(!isResearch){const topics=document.createElement('p');topics.className='project-topics';topics.textContent=project.tags.slice(0,3).join(' · ');article.append(topics)}index.append(article);
 });
 })();
