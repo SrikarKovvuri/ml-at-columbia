@@ -53,3 +53,8 @@
 .research-highlight h3{grid-column:1;margin:0}
 .research-highlight .project-description{grid-column:2;grid-row:1 / 3;max-width:650px;font-size:17px}
 @media(max-width:600px){#current-projects{grid-template-columns:1fr}.research-highlight .current-work-card{display:block}.research-highlight .project-kind{margin-bottom:10px}.research-highlight h3{margin-bottom:15px}.research-highlight .project-description{font-size:16px}}
+
+.work-page-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:64px}
+.work-page-links a{display:flex;align-items:center;justify-content:space-between;gap:25px;border-top:1px solid #bbcbd8;border-bottom:1px solid #bbcbd8;padding:24px 0;font:400 32px/1.2 Newsreader,Georgia;color:#17334f}
+.work-page-links a:hover{text-decoration:none;color:#326ca0}.work-page-links a span:last-child{font:24px Figtree,Arial}
+@media(max-width:600px){.work-page-links{grid-template-columns:1fr;gap:0}.work-page-links a{font-size:29px;padding:22px 0}.work-page-links a+a{border-top:0}}
