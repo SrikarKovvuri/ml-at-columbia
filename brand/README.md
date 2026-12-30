@@ -1,1 +1,3 @@
 Approved logos: horizontal crown-beside ML@CU (crown/beside.svg, date removed) and vertical option 02 crown above ML@CU (crown/v2.svg). Artwork uses the exact user-uploaded crown PNG; serif text is outlined Bodoni Moda (SIL OFL). Tightened viewBoxes for website placement. White lettering variant preserves the original blue crown. No repo changes or deployment.
+
+Crown variants now use vector paths traced from the approved supplied artwork. The image silhouette was converted with VTracer; the date remains clipped out, and wordmark paths and layout are retained. White variants no longer require a raster color filter.
