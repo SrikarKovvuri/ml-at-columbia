@@ -1,0 +1,17 @@
+/* Local design study: editorial work pages, real paper previews, no decorative artwork. */
+body[data-work-page] main{max-width:1260px;padding-top:65px;padding-bottom:85px}
+.work-page-intro{max-width:840px;margin-bottom:68px}.work-page-intro h1{margin-bottom:24px;font-size:clamp(52px,6vw,76px)}.work-page-intro>p{font:19px/1.7 Figtree,Arial;max-width:730px;margin:0}
+.collection-heading{font:400 34px/1.2 Newsreader,Georgia;margin:0 0 30px;color:#17334f;letter-spacing:-.025em}
+.publication{display:grid;grid-template-columns:190px minmax(0,1fr);gap:48px;border-top:1px solid #bbcbd8;padding:38px 0 42px;align-items:start}
+.paper-cover{display:block;border:1px solid #d5dde5;background:white;padding:6px;line-height:0}.paper-cover img{display:block;width:100%;height:auto}.paper-cover:hover{border-color:#17334f}
+.publication-venue{font:500 13px/1.6 Figtree,Arial;margin:0 0 13px}.publication-title{font:400 32px/1.15 Newsreader,Georgia;letter-spacing:-.02em;margin:0 0 17px;max-width:900px}
+.publication-authors{font:15px/1.65 Figtree,Arial;margin:0 0 17px}.publication-summary{font:16px/1.75 Figtree,Arial;margin:0 0 22px;max-width:820px}
+.paper-link{display:inline-flex;align-items:center;gap:20px;font:500 14px/1.5 Figtree,Arial;border-bottom:1px solid #17334f;padding-bottom:5px}
+.other-research{margin-top:50px}.research-note{padding:27px 0;border-top:1px solid #bbcbd8}.research-note h3{font:400 29px/1.2 Newsreader,Georgia;margin:0 0 14px}.research-note>p:last-child{font:16px/1.75 Figtree,Arial;max-width:900px;margin:0}
+.area-nav{display:flex;gap:30px;font:15px/1.5 Figtree,Arial;margin-top:27px}.area-nav a{border-bottom:1px solid #bbcbd8;padding-bottom:5px}
+body[data-work-page="projects"] #work-index{display:block}.project-area{scroll-margin-top:30px;margin-bottom:55px}.project-collection{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 56px}.project-story{border-top:1px solid #bbcbd8;padding:27px 0 34px;display:flex;flex-direction:column;align-items:flex-start;min-width:0}.project-story .project-kind{font:500 12px/1.5 Figtree,Arial;margin:0 0 13px}.project-name{font:400 31px/1.2 Newsreader,Georgia;margin:0 0 18px;letter-spacing:-.02em}.project-summary{font:16px/1.75 Figtree,Arial;margin:0 0 23px}.project-stack{font:13px/1.6 Figtree,Arial;margin:auto 0 0}
+@media(max-width:700px){body[data-work-page] main{padding-top:35px}.work-page-intro{margin-bottom:42px}.work-page-intro>p{font-size:17px}.publication{grid-template-columns:1fr;gap:23px;padding:28px 0 34px}.paper-cover{width:115px}.publication-title{font-size:29px}.publication-venue{font-size:12px}.publication-summary{font-size:16px}.project-collection{grid-template-columns:1fr}.collection-heading{font-size:29px}.project-name{font-size:28px}.area-nav{font-size:14px;gap:24px}}
+
+.publication .publication-venue{font:500 18px/1.5 Figtree,Arial;margin-bottom:18px}@media(max-width:700px){.publication .publication-venue{font-size:17px;line-height:1.55}}
+
+.publication-title{font-size:35px;line-height:1.15;margin-top:0}.paper-acceptance{font:17px/1.65 Figtree,Arial;margin:0 0 22px;color:#17334f}@media(max-width:700px){.publication-title{font-size:30px}.paper-acceptance{font-size:16px}}
