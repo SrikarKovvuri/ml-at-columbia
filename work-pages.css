@@ -21,3 +21,7 @@ body[data-work-page="projects"] .work-description{font-size:16px;line-height:1.7
 .site-footer .footer-identity{margin:0 auto}.site-footer nav{justify-content:center;gap:12px 24px}.site-footer .footer-contact{align-items:center;text-align:center;gap:6px}
 
 @media(max-width:700px){.page-header nav{flex-wrap:wrap}.page-header nav a,.site-footer nav a{min-height:36px;display:inline-flex;align-items:center}.index-entry{min-width:0}.index-entry h2{overflow-wrap:break-word}}
+
+.site-footer .footer-contact a{overflow-wrap:anywhere}
+
+.site-footer .footer-contact{max-width:720px}.site-footer .footer-contact p{font:15px/1.75 Figtree,Arial;color:#17334f;margin:0;text-align:center}.site-footer .footer-contact p a{text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
